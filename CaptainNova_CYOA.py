@@ -1,7 +1,7 @@
 # Choose Your Own Adventure — STARSHIP RUN
-# 5 scenes. Two options each time. Any input not "1" or "2" ends the game.
+# 3+ scenes. Two options each time. Incorrect input ends the game.
 # Uses: variables, input(), print(), for loops, conditionals, boolean operators
-# Extra credit: defines and calls two functions (one with parameters)
+# Extra credit option: defines and calls two functions (one with parameters)
 
 
 # ----- variables + prompts (lists hold scene text) -----
@@ -53,7 +53,7 @@ def game_over(reason):
 # ----- main game flow -----
 def main():
     print("""WELCOME TO STARSHIP RUN
-You are Captain Nova of the exploration vessel *Eclipse*. 
+You are Captain Nova of the exploration vessel Eclipse. 
 A routine survey mission turned into a disaster when a stray ion storm crippled your ship. 
 The crew has evacuated, leaving you to fight through failing systems and escape before the reactor overloads.
 Make careful choices to reach safety. Type 1 or 2 each time.\n""")
